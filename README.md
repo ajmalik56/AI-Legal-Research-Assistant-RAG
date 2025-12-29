@@ -42,59 +42,11 @@ python >= 3.12
 pip or uv (recommended)
 ```
 
-## Installation
 
-### Option 1: Using UV (Recommended)
 
-1. Install UV (if not already installed):
-```bash
-# On macOS and Linux
-curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# On Windows
-powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 
-# Or with pip
-pip install uv
-```
 
-2. Clone the repository:
-```bash
-git clone https://github.com/sougaaat/RAG-based-Legal-Assistant.git
-cd RAG-based-Legal-Assistant
-```
-
-3. Install dependencies with UV:
-```bash
-uv sync
-```
-
-### Option 2: Using Traditional pip
-
-1. Clone the repository:
-```bash
-git clone https://github.com/sougaaat/RAG-based-Legal-Assistant.git
-cd RAG-based-Legal-Assistant
-```
-
-2. Create a virtual environment:
-```bash
-python -m venv .venv
-```
-
-3. Activate the virtual environment:
-```bash
-# On Windows
-.venv\Scripts\activate
-
-# On macOS/Linux
-source .venv/bin/activate
-```
-
-4. Install required packages:
-```bash
-pip install -r requirements.txt
-```
 
 ## Configuration
 
@@ -184,14 +136,7 @@ The application uses an advanced RAG pipeline with several sophisticated compone
    - Maintains conversation history for follow-up questions
    - Includes appropriate legal disclaimers
 
-## API Keys Required
 
-- **Cohere API Key**: Required for the chat model (sign up at [Cohere](https://cohere.com/))
-- **OpenAI API Key**: Optional, if you want to switch to OpenAI models
-
-## Developer
-
-Developed by [Sougat Dey](https://www.linkedin.com/in/sougatdey/)
 
 ## License
 
